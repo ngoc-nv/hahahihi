@@ -15,3 +15,4 @@ if (typeof document !== "undefined") {
     .getElementById("generateBtn")
     .addEventListener("click", generateExcuse);
 }
+//
