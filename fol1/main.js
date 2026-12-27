@@ -16,3 +16,4 @@ if (typeof document !== "undefined") {
     .addEventListener("click", generateExcuse);
 }
 //
+//
